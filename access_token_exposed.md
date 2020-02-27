@@ -1,4 +1,4 @@
-# Access_token exposed
+# Danger : Access_token exposed
 
 An access_token is a unique identifier for a user session. This token can be a UUID or a [JWT Token](https://tools.ietf.org/html/rfc7519).
 
