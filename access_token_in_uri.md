@@ -1,4 +1,4 @@
-# access_token in URI
+# Danger : access_token in URI
 
 An access_token is a unique identifier for a user session. This token can be a UUID or a [JWT Token](https://tools.ietf.org/html/rfc7519).
 
