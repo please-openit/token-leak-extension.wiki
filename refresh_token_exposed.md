@@ -1,4 +1,4 @@
-# refresh_token exposed
+# Danger : refresh_token exposed
 A refresh_token is a kind of credentials, used to obtain an access_token without giving login/password.
 In other words, the "keep me signed in" option use it.
 
