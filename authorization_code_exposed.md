@@ -1,4 +1,4 @@
-# Authorization_code exposed
+# Danger : Authorization_code exposed
 
 [https://www.oauth.com/oauth2-servers/server-side-apps/authorization-code/](https://www.oauth.com/oauth2-servers/server-side-apps/authorization-code/)
 
