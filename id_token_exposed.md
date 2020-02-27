@@ -1,4 +1,4 @@
-# id_token exposed
+# Danger : id_token exposed
 
 An id_token contains user informations encoded in a [JWT Token](https://tools.ietf.org/html/rfc7519). It is part of openid connect.
 
